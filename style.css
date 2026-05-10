@@ -1,0 +1,48 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+.container {
+    display: flex;
+}
+
+.left{
+    width: 75%;
+}
+
+.right{
+    width: 25%;
+    border: 1px solid black;
+    padding: 1%;
+}
+
+.container2 {
+    display: flex;
+}
+
+.left2{
+    width: 50%;
+    
+}
+
+.right2{
+    width: 50%;
+    border: 1px solid black;
+    padding: top 30px bottom 30px;
+    
+}
+
+.twitter{
+    color: white;
+    background-color: #1DA1F2;
+    border:none;
+    border-radius:5px;
+}
+.post{
+    margin-bottom:40px;
+}
+
+mark{
+    background: yellow;
+}
